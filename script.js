@@ -1,4 +1,4 @@
-let concentracao = parseInt(prompt("Concentracao inicial (quantidade de moléculas de reagentes)"));
+let concentracao = parseInt(prompt("Concentração inicial (quantidade de moléculas de reagentes)"));
     let reagentes = [];
     let produtos = [];
 
@@ -151,3 +151,4 @@ let concentracao = parseInt(prompt("Concentracao inicial (quantidade de molécul
             b.y += ny * overlap / 2;
 
         }
+
